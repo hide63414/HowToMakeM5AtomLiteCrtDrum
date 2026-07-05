@@ -6,6 +6,9 @@ M5Stack Atom Lite、ブラウン管テレビ、コイルピックアップを使
 ブラウン管への映像信号は、M5Stack Atom Lite と M5UnitRCA を使って生成しています。
 基本はSDカードからデータを読み込んで再生しますが、SDカードが手元にない場合でも、本体の内蔵メモリ（フラッシュメモリ）に保存された予備のデータでそのまま動作する設計になっています。
 
+SDカードを完全に使用しないバージョンもあります。
+[HowToMakeM5AtomLiteCrtDrum_Flash](https://github.com/hide63414/HowToMakeM5AtomLiteCrtDrum_Flash)
+
 ## 特徴・機能
 
 - **SDカードからの演奏データ読み込み**
@@ -28,29 +31,29 @@ M5Stack Atom Lite、ブラウン管テレビ、コイルピックアップを使
 ![表示側材料](images/表示側材料.jpg)
 
 - **制御ユニット**：ATOM Lite
-  - （購入先：[スイッチサイエンス](https://ssci.to)）
+  - （購入先：[スイッチサイエンス](https://www.switch-science.com/products/6262)）
 - **映像出力ユニット**：M5Stack用 RCAコンポジットユニット
-  - （購入先：[スイッチサイエンス](https://ssci.to)）
+  - （購入先：[スイッチサイエンス](https://www.switch-science.com/products/8669)）
 - **拡張スロット**：ATOMIC TFカードリーダー
-  - （購入先：[スイッチサイエンス](https://ssci.to)）
+  - （購入先：[スイッチサイエンス](https://www.switch-science.com/products/9423)）
 - **ストレージ**：SDカード（16GB）
 
 ### 2. コイルピックアップ（センサー）ユニット
 ![ピックアップ材料](images/ピックアップ材料.jpg)
 
 - **コイル用電線**：AWG24 耐熱ビニル絶縁電線（黒）
-  - （参考：[Amazon | 協和ハーモネット](https://amazon.co.jp)）
+  - （参考：[Amazon | 協和ハーモネット](https://www.amazon.co.jp/dp/B094J4QDDS)）
 - **コイルの芯**：直径3〜3.5cm程度の筒（スプレーボトルの空き容器などを流用）
 - **RCAソケット**：RCA ソケット ケーブル付 DIY用
-  - （参考：[Amazon | RCAソケット](https://amazon.co.jp)）
+  - （参考：[Amazon | RCAソケット](https://www.amazon.co.jp/dp/B0G733YTMM)）
 - **電子部品**：抵抗（100kΩ 〜 1MΩ） ×1
 - **出力用ケーブル**：RCAピンプラグ - φ6.3mm 標準プラグ 変換ケーブル ×1
-  - （参考：[Amazon | F-Factory C-097](https://amazon.co.jp)）
+  - （参考：[Amazon | F-Factory C-097](https://www.amazon.co.jp/dp/B00CLM0BCC)）
 
 ### 3. 周辺機器・その他
 - **ノイズ対策機材**：Rowin ノイズリダクション NOISE GATE LEF-319
   - コイル特有の待機ノイズをカットするために使用します。
-  - （参考：[Amazon | Rowin](https://amazon.co.jp)）
+  - （参考：[Amazon | Rowin](https://www.amazon.co.jp/dp/B07T65ZL54)）
 - **ディスプレイ**：NTSC（RCA）入力対応のブラウン管テレビ ×1
 - **音響機器**：アンプ内蔵スピーカー（またはミキサー＋アンプ環境など） ×1
 
